@@ -10,7 +10,7 @@ declare(strict_types=1);
  * @license LGPL-3.0-or-later
  */
 
-namespace Contao\ManagerBundle\Tests\Fixtures\HttpKernel;
+namespace Contao\ManagerBundle\Fixtures\HttpKernel;
 
 use Contao\ManagerBundle\HttpKernel\ContaoKernel;
 use Symfony\Component\Filesystem\Path;
